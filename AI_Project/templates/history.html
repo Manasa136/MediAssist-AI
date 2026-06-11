@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>MediAssist-AI — History</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <nav class="topbar">
+    <div class="brand">MediAssist-AI</div>
+    <div>
+      <a href="/dashboard" class="nav-link">Dashboard</a>
+      <a href="/analyze" class="nav-link">Analyze</a>
+      <a href="/logout" class="nav-link">Logout</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h2>Prediction History</h2>
+    <p class="muted">View your previous symptom analyses</p>
+
+    {% if entries %}
+      <div class="history-list">
+        {% for item in entries %}
+          <div class="card">
+            <h3>{{ item.predicted_disease }}</h3>
+            <p><b>Symptoms:</b> {{ item.symptoms }}</p>
+            <p><b>Confidence:</b> {{ item.confidence }}</p>
+            <p><b>Date:</b> {{ item.timestamp }}</p>
+          </div>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p>No history found.</p>
+    {% endif %}
+  </main>
+
+</body>
+</html>

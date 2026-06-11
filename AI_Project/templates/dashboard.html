@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>MediAssist-AI — Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <nav class="topbar">
+    <div class="brand">MediAssist-AI</div>
+    <div>
+      <span>Welcome, {{ name }}</span>
+      
+      <a href="/logout" class="nav-link">Logout</a>
+      
+
+    </div>
+  </nav>
+
+  <main class="container">
+    <h2>Dashboard</h2>
+    <p>Use the Analyze page to enter symptoms and get AI-based disease predictions, doctor suggestions and tips.</p>
+
+    <div class="cards">
+       
+
+  <div class="card small">
+    <h3>Analyze Symptoms</h3>
+    <p>Use natural language to get AI-based disease predictions.</p>
+    <a class="btn" href="/analyze">Start</a>
+  </div>
+
+  <div class="card small">
+    <h3>Prediction History</h3>
+    <p>View your previous symptom analyses.</p>
+    <a class="btn" href="/history">View</a>
+  </div>
+
+</div>
+
+
+</div>
+
+
+  </main>
+</body>
+</html>

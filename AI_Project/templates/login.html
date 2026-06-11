@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <title>MediAssist-AI — Login</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="card center-card">
+    <h2 style="text-align:center; color:#0066ff;">MediAssist-AI</h2>
+    <p class="muted" style="text-align:center;">Login to continue</p>
+
+    {% if error %}
+      <div class="card" style="background:#ffe6e6; color:#a33;">{{ error }}</div>
+    {% endif %}
+
+    <form method="post">
+      <input name="email" type="text" placeholder="Email" required autocomplete="off">
+      <input name="password" type="password" placeholder="Password" required>
+      <button class="btn" style="width:100%;">Login</button>
+    </form>
+  </div>
+</body>
+</html>

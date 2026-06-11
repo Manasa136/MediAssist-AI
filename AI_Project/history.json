@@ -1,0 +1,107 @@
+[
+    {
+        "user": "student@example.com",
+        "symptoms": "i have feaver",
+        "predicted_disease": "Acid Reflux",
+        "confidence": 0.05,
+        "timestamp": "2025-11-27 11:12:25"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "i have headache",
+        "predicted_disease": "Hypertension",
+        "confidence": 0.056,
+        "timestamp": "2025-11-27 11:12:39"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "i have stomuck pain ,, so please give me the suggestions for that",
+        "predicted_disease": "Dengue Fever",
+        "confidence": 0.057,
+        "timestamp": "2025-11-27 11:14:03"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "i have rashes on my skins",
+        "predicted_disease": "Acid Reflux",
+        "confidence": 0.05,
+        "timestamp": "2025-11-27 11:15:10"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "i have rashes on my skins",
+        "predicted_disease": "Acid Reflux",
+        "confidence": 0.05,
+        "timestamp": "2025-11-27 11:15:11"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "i have rashes on my skins",
+        "predicted_disease": "Acid Reflux",
+        "confidence": 0.05,
+        "timestamp": "2025-11-27 11:15:15"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "i have rashes on my skins",
+        "predicted_disease": "Acid Reflux",
+        "confidence": 0.05,
+        "timestamp": "2025-11-27 11:15:16"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "i have rashes on my skins",
+        "predicted_disease": "Acid Reflux",
+        "confidence": 0.05,
+        "timestamp": "2025-11-27 11:15:16"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "i  have rashes on my skin\n",
+        "predicted_disease": "Anemia",
+        "confidence": 0.057,
+        "timestamp": "2025-11-27 11:16:57"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "i have a fever , headache, cold\n",
+        "predicted_disease": "Flu (Influenza)",
+        "confidence": 0.064,
+        "timestamp": "2025-11-27 11:22:39"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "I have skin allergy and red rashes\n",
+        "predicted_disease": "Chickenpox",
+        "confidence": 0.065,
+        "timestamp": "2025-11-27 11:23:05"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "I have skin allergy and red rashes\n",
+        "predicted_disease": "Chickenpox",
+        "confidence": 0.065,
+        "timestamp": "2025-11-27 11:23:07"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "I feel like vomiting and stomach pain",
+        "predicted_disease": "Stomach Infection",
+        "confidence": 0.062,
+        "timestamp": "2025-11-27 11:23:22"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "Chest is tight and hard to breathe",
+        "predicted_disease": "Bronchitis",
+        "confidence": 0.056,
+        "timestamp": "2025-11-27 11:23:47"
+    },
+    {
+        "user": "student@example.com",
+        "symptoms": "runny nose",
+        "predicted_disease": "Common Cold",
+        "confidence": 0.067,
+        "timestamp": "2026-06-11 20:43:27"
+    }
+]

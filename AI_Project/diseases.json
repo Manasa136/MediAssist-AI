@@ -1,0 +1,243 @@
+{
+  "Fever": {
+    "symptoms": [
+      "high temperature",
+      "body pain",
+      "chills",
+      "shivering",
+      "fatigue",
+      "weakness",
+      "sweating",
+      "warm body"
+    ],
+    "description": "A temporary increase in body temperature often caused by infection, inflammation, or viral illness."
+  },
+
+  "Common Cold": {
+    "symptoms": [
+      "runny nose",
+      "stuffy nose",
+      "sneezing",
+      "sore throat",
+      "cough",
+      "mild fever",
+      "watery eyes",
+      "nasal congestion"
+    ],
+    "description": "A mild viral infection of the nose and throat, causing sneezing, congestion, and sore throat."
+  },
+
+  "Flu (Influenza)": {
+    "symptoms": [
+      "high fever",
+      "chills",
+      "dry cough",
+      "headache",
+      "body ache",
+      "extreme fatigue",
+      "sore throat"
+    ],
+    "description": "A contagious respiratory illness caused by influenza viruses, stronger than a common cold."
+  },
+
+  "Migraine": {
+    "symptoms": [
+      "severe headache",
+      "throbbing pain",
+      "nausea",
+      "vomiting",
+      "light sensitivity",
+      "sound sensitivity",
+      "blurred vision"
+    ],
+    "description": "A neurological condition with intense, throbbing headaches often accompanied by nausea and sensory sensitivity."
+  },
+
+  "Allergy": {
+    "symptoms": [
+      "sneezing",
+      "itchy eyes",
+      "watery eyes",
+      "runny nose",
+      "skin rash",
+      "itching",
+      "redness"
+    ],
+    "description": "An immune system reaction to substances such as dust, pollen, or certain foods."
+  },
+
+  "Asthma": {
+    "symptoms": [
+      "shortness of breath",
+      "coughing",
+      "wheezing",
+      "chest tightness",
+      "difficulty breathing"
+    ],
+    "description": "A chronic lung condition causing airway inflammation and difficulty in breathing."
+  },
+
+  "Diabetes": {
+    "symptoms": [
+      "frequent urination",
+      "increased thirst",
+      "extreme hunger",
+      "fatigue",
+      "blurred vision",
+      "slow healing wounds"
+    ],
+    "description": "A metabolic disease causing high blood sugar due to insulin issues."
+  },
+
+  "Hypertension": {
+    "symptoms": [
+      "headache",
+      "dizziness",
+      "shortness of breath",
+      "nosebleeds",
+      "blurred vision"
+    ],
+    "description": "A condition where blood pressure is consistently too high."
+  },
+
+  "Stomach Infection": {
+    "symptoms": [
+      "abdominal pain",
+      "diarrhea",
+      "vomiting",
+      "nausea",
+      "fever",
+      "cramps",
+      "loss of appetite"
+    ],
+    "description": "An infection affecting the digestive tract, usually caused by viruses or contaminated food."
+  },
+
+  "Food Poisoning": {
+    "symptoms": [
+      "vomiting",
+      "diarrhea",
+      "stomach cramps",
+      "nausea",
+      "fever",
+      "fatigue"
+    ],
+    "description": "Illness caused by eating contaminated or spoiled food."
+  },
+
+  "COVID-19": {
+    "symptoms": [
+      "fever",
+      "dry cough",
+      "loss of smell",
+      "loss of taste",
+      "tiredness",
+      "breathing difficulty",
+      "sore throat"
+    ],
+    "description": "A viral respiratory disease caused by SARS-CoV-2."
+  },
+
+  "Bronchitis": {
+    "symptoms": [
+      "persistent cough",
+      "mucus",
+      "chest discomfort",
+      "fatigue",
+      "shortness of breath"
+    ],
+    "description": "Inflammation of bronchial tubes causing coughing and mucus production."
+  },
+
+  "Pneumonia": {
+    "symptoms": [
+      "high fever",
+      "chest pain",
+      "cough with phlegm",
+      "shallow breathing",
+      "fatigue",
+      "sweating"
+    ],
+    "description": "A lung infection causing inflammation and fluid in the air sacs."
+  },
+
+  "Acid Reflux": {
+    "symptoms": [
+      "burning chest pain",
+      "heartburn",
+      "acid taste",
+      "sore throat",
+      "regurgitation"
+    ],
+    "description": "A digestive condition where stomach acid flows back into the esophagus."
+  },
+
+  "UTI (Urinary Tract Infection)": {
+    "symptoms": [
+      "burning urination",
+      "frequent urination",
+      "pelvic pain",
+      "cloudy urine",
+      "strong urine smell"
+    ],
+    "description": "Infection in the urinary system, common in women."
+  },
+
+  "Thyroid Disorder": {
+    "symptoms": [
+      "hair loss",
+      "fatigue",
+      "weight gain",
+      "cold intolerance",
+      "dry skin",
+      "irregular periods"
+    ],
+    "description": "A condition where thyroid hormones are imbalanced."
+  },
+
+  "Anemia": {
+    "symptoms": [
+      "fatigue",
+      "pale skin",
+      "weakness",
+      "shortness of breath",
+      "dizziness"
+    ],
+    "description": "A condition where the body lacks enough healthy red blood cells."
+  },
+
+  "Dengue Fever": {
+    "symptoms": [
+      "high fever",
+      "severe headache",
+      "joint pain",
+      "rash",
+      "nausea",
+      "bleeding gums"
+    ],
+    "description": "A mosquito-borne viral disease causing fever and severe body pain."
+  },
+
+  "Malaria": {
+    "symptoms": [
+      "fever",
+      "chills",
+      "sweating",
+      "nausea",
+      "vomiting",
+      "headache"
+    ],
+    "description": "A mosquito-borne infectious disease affecting red blood cells."
+  },
+
+  "Chickenpox": {
+    "symptoms": [
+      "itchy rash",
+      "fever",
+      "tiredness",
+      "loss of appetite",
+      "red spots"
+    ],
+    "description": "A viral infection that causes an itchy blister-like rash."
+  }
+}

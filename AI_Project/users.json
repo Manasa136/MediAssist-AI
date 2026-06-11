@@ -1,0 +1,25 @@
+{
+  "student@example.com": {
+    "name": "Student User",
+    "password": "student123",
+    "role": "student"
+  },
+
+  "user1@gmail.com": {
+    "name": "User One",
+    "password": "pass1",
+    "role": "student"
+  },
+
+  "user2@gmail.com": {
+    "name": "User Two",
+    "password": "pass2",
+    "role": "student"
+  },
+
+  "teacher@college.com": {
+    "name": "Teacher",
+    "password": "teacher123",
+    "role": "faculty"
+  }
+}

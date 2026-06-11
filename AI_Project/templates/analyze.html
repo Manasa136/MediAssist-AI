@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>MediAssist-AI — Analyze</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <nav class="topbar">
+    <div class="brand">MediAssist-AI</div>
+    <div>
+      <a href="/dashboard" class="nav-link">Dashboard</a>
+      <a href="/logout" class="nav-link">Logout</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h2>Symptom Analyzer</h2>
+    <p>Enter your symptoms (comma separated or plain text):</p>
+
+    <div class="card">
+      <textarea id="symptoms" placeholder="e.g. sore throat, runny nose, headache" rows="4"></textarea>
+      <button class="btn" onclick="analyze()">Analyze</button>
+      <div id="result" style="margin-top:16px;"></div>
+    </div>
+  </main>
+
+  <script>
+    async function analyze() {
+      const symptoms = document.getElementById('symptoms').value;
+      if (!symptoms.trim()) { alert('Please enter symptoms'); return; }
+
+      const res = await fetch('/analyze', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({symptoms})
+      });
+      const data = await res.json();
+      if (data.error) { document.getElementById('result').innerText = data.error; return; }
+
+      document.getElementById('result').innerHTML = `
+        <h3>Predicted Disease: ${data.disease} <small style="font-weight:400;color:#666"> (confidence: ${data.confidence})</small></h3>
+        <p><b>Description:</b> ${data.description}</p>
+        <p><b>Typical Symptoms:</b> ${data.symptoms_list.join(', ')}</p>
+        <h4>Suggested Doctor</h4>
+        <p>${data.doctor.name} — ${data.doctor.specialization} <br>Contact: ${data.doctor.contact}</p>
+        <p class="muted">This tool is for educational/demo purposes. Always consult a professional for diagnosis.</p>
+      `;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+/* static/style.css */
+body { font-family: Inter, Arial, sans-serif; margin:0; background:#f6fbff; color:#222; }
+.topbar { display:flex; justify-content:space-between; align-items:center; padding:12px 24px; background:#fff; box-shadow:0 1px 4px rgba(10,10,10,0.06); }
+.brand { font-weight:700; font-size:18px; color:#0077cc; }
+.nav-link { margin-left:12px; color:#0077cc; text-decoration:none; padding:8px; }
+.container { max-width:900px; margin:28px auto; padding:0 16px; }
+.card { background:#fff; padding:18px; border-radius:8px; box-shadow:0 6px 20px rgba(30,30,30,0.03); }
+.center-card { max-width:420px; margin:60px auto; padding:24px; }
+input, textarea { width:100%; padding:10px 12px; margin:8px 0; border:1px solid #e4eef8; border-radius:6px; box-sizing:border-box; }
+.btn { background:#0077cc; color:#fff; padding:10px 14px; border:0; border-radius:6px; cursor:pointer; text-decoration:none; }
+.muted { color:#666; }
+.cards { display:flex; gap:12px; margin-top:18px; }
+.card.small { flex:1; padding:12px; }
+.error { background:#ffe6e6; color:#a22; padding:8px; border-radius:6px; margin-bottom:8px; }
+.small { font-size:12px; color:#777; }

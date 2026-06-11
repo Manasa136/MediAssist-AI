@@ -1,0 +1,9 @@
+{
+  "Fever": {"name": "Dr. Asha Nair", "specialization": "General Physician", "contact": "9876543210"},
+  "Common Cold": {"name": "Dr. Ravi Kumar", "specialization": "ENT Specialist", "contact": "9123456789"},
+  "Migraine": {"name": "Dr. Sneha Rao", "specialization": "Neurologist", "contact": "9812345670"},
+  "Stomach Infection": {"name": "Dr. Karan Patel", "specialization": "Gastroenterologist", "contact": "9900112233"},
+  "Diabetes": {"name": "Dr. Shreya Patil", "specialization": "Endocrinologist", "contact": "9988776655"},
+  "Allergy": {"name": "Dr. Meera Singh", "specialization": "Allergist/Immunologist", "contact": "9776655443"}
+}
+
